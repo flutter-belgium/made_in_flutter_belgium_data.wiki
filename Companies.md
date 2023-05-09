@@ -6,7 +6,7 @@ Required assets:
 
 - assets/img/logo.webp
 
-# Folder Structure for a project
+# Folder Structure for a company
 ```
 companies/your_company
 ├── assets/img/logo.webp
