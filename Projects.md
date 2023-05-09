@@ -1,6 +1,4 @@
-# Project Documentation
-
-## Assets
+# Assets
 
 Assets will be use to populate the UI
 
@@ -8,7 +6,8 @@ Required assets:
 
 - assets/img/app_icon.webp
 
-## Folder Structure for a project
+# Folder Structure for a project
+
 ```
 projects/your_project
 ├── assets/img/screenshots/screenshot_1.webp
@@ -19,7 +18,7 @@ projects/your_project
 
 The easiest to get the right images is use the public images from the playstore.
 
-## Json Documentation
+# Json Documentation
 
 This JSON object is structured as follows:
 
@@ -44,7 +43,7 @@ This JSON object is structured as follows:
 }
 ```
 
-## File location
+# File location
 
 /projects/your_project/info.json
 
