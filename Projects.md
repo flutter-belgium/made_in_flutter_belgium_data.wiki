@@ -25,22 +25,24 @@ This JSON object is structured as follows:
 ## Example
 
 ```
+
 {
-    "name": "",
-    "description": "",
-    "publisher": "",
+    "name": "My App",
+    "description": "This is an awesome app!",
+    "publisher": "My Company",
     "developers": [
         {
-            "githubUserName": ""
+            "githubUserName": "johndoe",
+            "companyName": null
         }
     ],
-    "releaseData": "",
+    "releaseData": "2023-01-01",
     "links": {
-        "appstore": null,
-        "playstore": null,
-        "website": null,
-        "youTube": null,
-        "demoYouTubeVideo": null
+        "appstore": "https://appstore.com/myapp",
+        "playstore": "https://playstore.com/myapp",
+        "website": "https://myapp.com",
+        "youTube": "https://youtube.com/myapp",
+        "demoYouTubeVideo": "https://youtube.com/myappdemo"
     }
 }
 ```
@@ -118,27 +120,3 @@ This JSON object is structured as follows:
 - Data type: string or null
 - Description: Represents the link to a demo video of the application on YouTube or null if not available.
 - Constraints: None.
-
-## Example
-
-```
-{
-    "name": "My App",
-    "description": "This is an awesome app!",
-    "publisher": "My Company",
-    "developers": [
-        {
-            "githubUserName": "johndoe",
-            "companyName": null
-        }
-    ],
-    "releaseData": "2023-01-01",
-    "links": {
-        "appstore": "https://appstore.com/myapp",
-        "playstore": "https://playstore.com/myapp",
-        "website": "https://myapp.com",
-        "youTube": "https://youtube.com/myapp",
-        "demoYouTubeVideo": "https://youtube.com/myappdemo"
-    }
-}
-```
