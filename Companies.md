@@ -43,26 +43,26 @@ This JSON object is structured as follows:
 
 - Data type: string (optional)
 - Description: Represents a description of the object.
-- Default: null
 - Constraints: None.
+- Default: `null`
 
 ### `useLogoInsteadOfTextTitle`
 
 - Data type: boolean (optional)
 - Description: If set to true, the company logo will be used as the title instead of text.
-- Default: false
 - Constraints: None.
+- Default: `false`
 
 ### `links`
 
 - Data type: object (optional)
 - Description: Represents all links related to the company.
-- Default: null
 - Constraints: None.
+- Default: `null`
 
 #### `website`
 
 - Data type: string (optional)
 - Description: Represents the marketing website of the company
-- Default: null
 - Constraints: Should start with `https://`
+- Default: `null`
