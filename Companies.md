@@ -18,11 +18,6 @@ companies/your_company_name
 
 This JSON object is structured as follows:
 
-
-## File location
-
-/companies/your_company/info.json
-
 ## Example
 
 ```
