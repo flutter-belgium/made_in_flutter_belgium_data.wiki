@@ -23,9 +23,9 @@ This JSON object is structured as follows:
     "name": "My Full Name",
     "description": "This is a description about myself",
     "links": {
-        "linkedin": "https://linkedin.com",
-        "personalWebsite": "https://mywebsite.com",
-        "freelanceWebsite": "https://mywebsite.com",
+        "linkedin": "https://linkedin.com/in/mylinkedinhandle",
+        "personalWebsite": "https://my-website.com",
+        "freelanceWebsite": "https://my-freelance-website.com",
     }
 }
 ```
