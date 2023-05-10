@@ -33,38 +33,50 @@ This JSON object is structured as follows:
 
 ## Properties
 
+### `githubUserName`
+
+- Data type: string (required)
+- Description: Represents the GitHub username of the developer. It can be found in the URL of the developer's GitHub account.
+- Constraints: This should be a real githubUserName. A check will be done if it is valid. And the profile picture will be used from GitHub
+
 ### `name`
 
-- Data type: string or null
+- Data type: string (optional)
 - Description: Represents the full name of the developer.
 - Constraints: None.
+- Default: `null`
 
 ### `description`
 
-- Data type: string or null
-- Description: Represents a brief description of the developer.
+- Data type: string (optional)
+- Description: Represents a description of the developer.
 - Constraints: None.
+- Default: `null`
 
 ### `links`
 
-- Data type: object
-- Description: Represents a collection of links related to the developer.
+- Data type: object (optional)
+- Description: Represents all links related to the developer.
 - Constraints: None.
-
-#### `personalWebsite`
-
-- Data type: string or null
-- Description: Represents the link to the developers's personal website or null if not available.
-- Constraints: None.
-
-#### `freelanceWebsite`
-
-- Data type: string or null
-- Description: Represents the link to the developers's freelance website or null if not available.
-- Constraints: None.
+- Default: `null`
 
 #### `linkedin`
 
-- Data type: string or null
-- Description: Represents the link to the developers linkedin or null if not available.
+- Data type: string (optional)
+- Description: Represents the link to the developer's LinkedIn.
 - Constraints: None.
+- Default: `null`
+
+#### `personalWebsite`
+
+- Data type: string (optional)
+- Description: Represents the link to the developer's personal website.
+- Constraints: None.
+- Default: `null`
+
+#### `freelanceWebsite`
+
+- Data type: string (optional)
+- Description: Represents the link to the developer's freelance website.
+- Constraints: None.
+- Default: `null`
