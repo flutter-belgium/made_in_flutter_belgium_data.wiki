@@ -20,10 +20,11 @@ This JSON object is structured as follows:
 
 ```
 {
+    "githubUserName": "my-github-user-name",
     "name": "My Full Name",
-    "description": "This is a description about myself",
+    "description": "This is a description of myself",
     "links": {
-        "linkedin": "https://linkedin.com/in/mylinkedinhandle",
+        "linkedin": "https://linkedin.com/in/my-linkedin-handle",
         "personalWebsite": "https://my-website.com",
         "freelanceWebsite": "https://my-freelance-website.com",
     }
