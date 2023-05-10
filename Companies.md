@@ -35,31 +35,34 @@ This JSON object is structured as follows:
 
 ### `name`
 
-- Data type: string
-- Description: Represents the name of the object.
-- Constraints: None.
+- Data type: string (required)
+- Description: Represents the name of the company.
+- Constraints: This should be precisely the same as its parent folder.
 
 ### `description`
 
-- Data type: string
+- Data type: string (optional)
 - Description: Represents a description of the object.
-- Constraints: None.
-
-### `links`
-
-- Data type: object
-- Description: Represents a collection of links related to the object.
+- Default: null
 - Constraints: None.
 
 ### `useLogoInsteadOfTextTitle`
 
-- Data type: boolean
-- Description: If set to true the logo of the company will be used as title instead of text.
+- Data type: boolean (optional)
+- Description: If set to true, the company logo will be used as the title instead of text.
 - Default: false
+- Constraints: None.
+
+### `links`
+
+- Data type: object (optional)
+- Description: Represents all links related to the company.
+- Default: null
 - Constraints: None.
 
 #### `website`
 
-- Data type: string or null
-- Description: Represents a link to the object's website, or null if not available.
-- Constraints: None.
+- Data type: string (optional)
+- Description: Represents the marketing website of the company
+- Default: null
+- Constraints: Should start with `https://`
