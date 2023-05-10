@@ -22,6 +22,8 @@ The easiest to get the right images is use the public images from the playstore.
 
 This JSON object is structured as follows:
 
+## Example
+
 ```
 {
     "name": "",
@@ -42,10 +44,6 @@ This JSON object is structured as follows:
     }
 }
 ```
-
-# File location
-
-/projects/your_project/info.json
 
 ## Properties
 
