@@ -28,7 +28,7 @@ This JSON object is structured as follows:
 
 {
     "name": "My App",
-    "description": "This is an awesome app!",
+    "description": "This is an awesome company!",
     "publisher": "My Company",
     "developers": [
         {
