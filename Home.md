@@ -19,5 +19,5 @@ Published by a company. ([Add your company](https://github.com/flutter-belgium/m
 Publisher is null in a project ([Documentation](https://github.com/flutter-belgium/made_in_flutter_belgium_data/wiki/Projects#publisher))
 
 ## Roadmap
-[Data board](https://github.com/orgs/flutter-belgium/projects/1)
-[Website board](https://github.com/orgs/flutter-belgium/projects/2)
+- [Data board](https://github.com/orgs/flutter-belgium/projects/1)
+- [Website board](https://github.com/orgs/flutter-belgium/projects/2)
