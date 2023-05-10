@@ -63,7 +63,7 @@ This JSON object is structured as follows:
 #### `linkedin`
 
 - Data type: string (optional)
-- Description: Represents the link to the developer's LinkedIn.
+- Description: Represents the link to the developer's LinkedIn. (Should start with `https://linkedin.com/in/` or `https://www.linkedin.com/in/`)
 - Constraints: None.
 - Default: `null`
 
