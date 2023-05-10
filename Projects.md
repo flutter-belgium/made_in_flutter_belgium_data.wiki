@@ -25,7 +25,6 @@ This JSON object is structured as follows:
 ## Example
 
 ```
-
 {
     "name": "My App",
     "description": "This is an awesome company!",
