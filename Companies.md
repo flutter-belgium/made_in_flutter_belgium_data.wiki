@@ -32,6 +32,10 @@ This JSON object is structured as follows:
 }
 ```
 
+## Agency Support
+
+As you can see, there is no option to set that you are an agency. Right now we detect that the company is an agency if developers worked on a project that the company itself did not publish. (set `companyName` in the developer list of a project, to indicate that the company worked on that project) [Checkout the documentation here](https://github.com/flutter-belgium/made_in_flutter_belgium_data/wiki/Projects#comapanyname)
+
 ## Properties
 
 ### `name`
