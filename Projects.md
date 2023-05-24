@@ -32,7 +32,7 @@ This JSON object is structured as follows:
     "developers": [
         {
             "githubUserName": "johndoe",
-            "companyName": null
+            "companyName": "companyName",
         }
     ],
     "releaseData": "2023-01-01",
@@ -76,6 +76,12 @@ This JSON object is structured as follows:
 
 - Data type: string
 - Description: Represents the GitHub username of the developer.
+- Constraints: None.
+
+#### `comapanyName`
+
+- Data type: string or null
+- Description: Represents the company the developer was working for. (If it is the same as the publisher, no need to set this one)
 - Constraints: None.
 
 ### `releaseData`
