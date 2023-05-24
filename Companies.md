@@ -26,7 +26,8 @@ This JSON object is structured as follows:
     "description": "This is an example company description.",
     "useLogoInsteadOfTextTitle": false,
     "links": {
-        "website": "https://example-company.com"
+        "website": "https://example-company.com",
+        "jobWebsite": "https://example-company.com/jobs"
     }
 }
 ```
@@ -64,5 +65,12 @@ This JSON object is structured as follows:
 
 - Data type: string (optional)
 - Description: Represents the marketing website of the company
+- Constraints: Should start with `https://`
+- Default: `null`
+
+#### `jobWebsite`
+
+- Data type: string (optional)
+- Description: Represents the job website of the company
 - Constraints: Should start with `https://`
 - Default: `null`
