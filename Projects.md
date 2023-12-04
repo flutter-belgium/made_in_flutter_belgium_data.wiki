@@ -109,10 +109,17 @@ This JSON object is structured as follows:
 - Description: Represents the link to the application's listing on the Google Play Store or null if not available.
 - Constraints: None.
 
-#### `website`
+#### `webApp`
 
 - Data type: string or null
 - Description: Represents the link to the application's website or null if not available.
+- Constraints: None.
+
+
+#### `marketingWebsite`
+
+- Data type: string or null
+- Description: Represents the link to the application's marketing website or null if not available.
 - Constraints: None.
 
 #### `youTube`
