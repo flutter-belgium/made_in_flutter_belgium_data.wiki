@@ -39,7 +39,8 @@ This JSON object is structured as follows:
     "links": {
         "appstore": "https://appstore.com/myapp",
         "playstore": "https://playstore.com/myapp",
-        "website": "https://myapp.com",
+        "webApp": "https://my.myapp.com",
+        "marketingWebsite": "https://myapp.com",
         "youTube": "https://youtube.com/myapp",
         "demoYouTubeVideo": "https://youtube.com/myappdemo"
     }
